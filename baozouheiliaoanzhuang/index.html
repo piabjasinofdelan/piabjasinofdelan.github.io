@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暴走黑料安装包下载_黑料APP客户端安装包下载_暴走黑料官方最新版本下载</title>
+<meta name="description" content="暴走黑料安装包下载官方页面，提供暴走黑料APP客户端最新安装包下载、版本说明、安装方法与常见问题解答，兼容安卓与iOS，安全稳定。">
+<meta name="keywords" content="暴走黑料安装包下载,黑料APP客户端,暴走黑料下载">
+<meta name="theme-color" content="#1b2a4a">
+<meta property="og:title" content="暴走黑料安装包下载_黑料APP客户端安装包下载">
+<meta property="og:description" content="暴走黑料安装包下载官方页面，提供最新安装包下载与安装指引。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/baozou-heiliaodownload/">
+<style>
+:root{
+  --brand:#1b2a4a;
+  --brand-2:#2b4a7d;
+  --accent:#e8612c;
+  --accent-soft:#fdece4;
+  --ink:#131a26;
+  --muted:#5a6779;
+  --line:#dde4ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(27,42,74,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* ---------- 顶部条 ---------- */
+.topbar{
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));
+  color:#eaf1fb;
+  font-size:.85rem;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.topbar strong{color:#fff}
+
+/* ---------- 导航 ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:clamp(1.15rem,2vw,1.45rem);
+  font-weight:800;
+  letter-spacing:.5px;
+  color:var(--brand);
+  white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.menu{display:flex;align-items:center;gap:1.4rem;list-style:none;margin:0;padding:0}
+.menu a{
+  position:relative;font-weight:600;color:var(--ink);padding:.25rem 0;font-size:.95rem;
+}
+.menu a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--accent);transition:width .25s ease;
+}
+.menu a:hover::after,.menu a:focus-visible::after{width:100%}
+.menu a[aria-current="true"]{color:var(--accent)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:1px solid transparent;border-radius:999px;padding:.62rem 1.25rem;
+  font-weight:700;font-size:.92rem;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(232,97,44,.32)}
+.btn-primary:hover{background:#d2551f;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2);transform:translateY(-2px)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  width:44px;height:40px;font-size:1.2rem;cursor:pointer;
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:
+    radial-gradient(circle at 82% 18%,rgba(232,97,44,.18),transparent 52%),
+    linear-gradient(160deg,#1b2a4a,#27406b 55%,#1c2f50);
+  color:#e8eef8;
+  padding:clamp(2.6rem,7vw,5.2rem) 0;
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.badge{
+  display:inline-block;background:rgba(232,97,44,.2);border:1px solid rgba(232,97,44,.55);
+  color:#ffb892;border-radius:999px;padding:.28rem .9rem;font-size:.8rem;font-weight:700;margin-bottom:1rem;
+}
+.hero h1{color:#fff;font-size:clamp(1.7rem,4.4vw,2.85rem);letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ff9a66}
+.hero p{color:#c7d5ea;max-width:52ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.16)}
+.hero-stats div strong{display:block;font-size:1.35rem;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#a9bcd8}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:20px;padding:1.2rem;box-shadow:0 20px 50px rgba(0,0,0,.28);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;margin-bottom:1rem}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.9rem;color:#cddaea}
+.hero-card li{display:flex;gap:.55rem;padding:.4rem 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.hero-card li:last-child{border-bottom:0}
+.hero-card li::before{content:"✓";color:#ff9a66;font-weight:800}
+
+/* ---------- 通用 section ---------- */
+section{padding:clamp(2.4rem,5.5vw,4.4rem) 0}
+.sec-head{max-width:64ch;margin-bottom:2rem}
+.sec-tag{color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:2px;text-transform:uppercase}
+.sec-head p{color:var(--muted)}
+.alt{background:#fff}
+
+/* ---------- 概览 ---------- */
+.overview-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.ov-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.ov-card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(27,42,74,.16);border-color:#c3d3e8}
+.ov-card .idx{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:1px}
+.ov-card h3{margin:.5rem 0 .5rem;color:var(--brand)}
+.ov-card p{color:var(--muted);font-size:.94rem;margin:0}
+
+/* ---------- 下载区 ---------- */
+.download-panel{
+  background:linear-gradient(150deg,#1b2a4a,#2b4a7d);
+  color:#e8eef8;border-radius:20px;padding:clamp(1.5rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.5rem);align-items:center;
+  box-shadow:0 22px 50px rgba(27,42,74,.3);
+}
+.download-panel h2{color:#fff}
+.download-panel p{color:#c3d2e7}
+.pk-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.7rem}
+.pk-list li{
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);
+  border-radius:12px;padding:.85rem 1.1rem;font-size:.92rem;
+}
+.pk-list b{color:#fff}
+.pk-list small{color:#9fb4d1;display:block;font-size:.78rem}
+.dl-note{font-size:.82rem;color:#9fb4d1;margin-top:1rem}
+.copy-btn{
+  background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.3);
+  border-radius:8px;padding:.35rem .8rem;font-size:.8rem;cursor:pointer;font-family:inherit;
+  transition:background .2s;
+}
+.copy-btn:hover{background:var(--accent);border-color:var(--accent)}
+
+/* ---------- 筛选 ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem .9rem;background:#fff;
+}
+.search-box input{
+  border:0;outline:0;font-family:inherit;font-size:.88rem;width:min(200px,40vw);color:var(--ink);
+}
+.search-box button{background:var(--brand-2);border:0;color:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.8rem;cursor:pointer;font-family:inherit}
+.version-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.version-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;display:flex;flex-direction:column;gap:.5rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.version-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(27,42,74,.14)}
+.version-card .meta{display:flex;justify-content:space-between;font-size:.76rem;color:var(--muted)}
+.tag{background:var(--accent-soft);color:#b3441a;border-radius:6px;padding:.1rem .55rem;font-weight:700;font-size:.74rem}
+.tag.blue{background:#e6eefb;color:#2b4a7d}
+.version-card h3{margin:.2rem 0 0;font-size:1.02rem;color:var(--brand)}
+.version-card p{font-size:.88rem;color:var(--muted);margin:0;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.4rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.like-btn,.fav-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.28rem .75rem;
+  font-size:.8rem;cursor:pointer;font-family:inherit;color:var(--muted);transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b3441a}
+.fav-btn.faved{background:#e6eefb;border-color:var(--brand-2);color:var(--brand-2)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* ---------- 安装步骤 ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem 1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  position:absolute;top:-14px;left:1.1rem;background:var(--accent);color:#fff;
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:.85rem;
+}
+.step h3{margin-top:1rem;font-size:1rem;color:var(--brand)}
+.step p{font-size:.88rem;color:var(--muted);margin:0}
+
+/* ---------- 资讯图文 ---------- */
+.news-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start}
+.news-main{
+  background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+}
+.news-main img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news-body{padding:1.4rem}
+.news-body h3{color:var(--brand)}
+.news-body p{color:var(--muted);font-size:.93rem}
+.news-list{display:grid;gap:.9rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:#bdd0e6;transform:translateX(4px)}
+.news-item h3{font-size:.98rem;margin:0 0 .35rem;color:var(--brand)}
+.news-item p{font-size:.85rem;color:var(--muted);margin:0}
+.news-item time{font-size:.74rem;color:var(--accent);font-weight:700}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 1.1rem;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#bdd0e6;box-shadow:0 8px 20px rgba(27,42,74,.08)}
+.faq summary{
+  cursor:pointer;font-weight:700;color:var(--brand);padding:.95rem 0;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-size:1.25rem;font-weight:700;transition:transform .2s}
+.faq details[open] summary::after{content:"−"}
+.faq p{color:var(--muted);font-size:.9rem;margin:0 0 1rem}
+
+/* ---------- 评论区 ---------- */
+.comments{display:grid;gap:1rem}
+.comments-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.comments-head p{color:var(--muted);font-size:.9rem;margin:0}
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem}
+.comment strong{color:var(--brand);font-size:.93rem}
+.comment span{color:var(--muted);font-size:.78rem;margin-left:.5rem}
+.comment p{font-size:.9rem;color:var(--muted);margin:.4rem 0 0}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(120deg,#e8612c,#f28b4b);
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap;
+  box-shadow:0 20px 44px rgba(232,97,44,.3);
+}
+.cta h2{color:#fff;margin-bottom:.35rem}
+.cta p{margin:0;color:#fff4ec}
+.cta .btn-ghost{background:#fff;color:#c9441a;border-color:transparent}
+
+/* ---------- Footer ---------- */
+footer.site{background:var(--brand);color:#b9c9de;padding:3rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.88rem}
+.foot-grid a{color:#b9c9de}
+.foot-grid a:hover{color:#ff9a66}
+.foot-about p{font-size:.86rem;line-height:1.9}
+.foot-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;
+}
+
+/* ---------- 回到顶部 ---------- */
+.to-top{
+  position:fixed;right:clamp(12px,3vw,28px);bottom:clamp(14px,3vw,28px);
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(27,42,74,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--accent)}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:clamp(24px,6vw,48px);transform:translate(-50%,20px);
+  background:#131a26;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;visibility:hidden;transition:all .3s;z-index:99;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .overview-grid,.version-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .download-panel{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .menu{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 32px rgba(27,42,74,.12);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem;
+  }
+  .menu.open{max-height:420px;padding:.6rem 1.2rem 1rem}
+  .menu li{border-bottom:1px solid var(--line)}
+  .menu li:last-child{border-bottom:0}
+  .menu a{display:block;padding:.85rem 0}
+  .overview-grid,.version-grid,.steps{grid-template-columns:1fr}
+  .hero-stats{gap:1.4rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>暴走黑料安装包下载更新日期：<strong>2026/12/24</strong></span>
+    <span>官方验证 · 多端适配 · 安装指引</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top">暴走黑料安装包<span>下载</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainMenu" aria-label="展开导航菜单">☰</button>
+    <ul class="menu" id="mainMenu">
+      <li><a href="#overview" aria-current="true">平台概览</a></li>
+      <li><a href="#download">安装包下载</a></li>
+      <li><a href="#versions">版本筛选</a></li>
+      <li><a href="#install">安装步骤</a></li>
+      <li><a href="#news">更新资讯</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">官方安装包 · 2026 年 12 月版</span>
+        <h1>暴走黑料安装包下载<em>官方指引</em></h1>
+        <p>本页汇总暴走黑料安装包下载的最新渠道、校验方式与安装步骤，覆盖安卓、iOS 与平板端。所有安装包均由官方渠道分发，支持版本比对、筛选与收藏，便于一次找齐所需文件。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">立即获取安装包</a>
+          <a class="btn btn-ghost" href="#faq">查看安装问题</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3 端</strong><span>安卓 / iOS / 平板</span></div>
+          <div><strong>12</strong><span>可选版本记录</span></div>
+          <div><strong>98%</strong><span>安装成功率反馈</span></div>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=70" alt="手机端暴走黑料安装包下载与安装界面示意" loading="lazy">
+        <ul>
+          <li>新增版本校验码，下载后可核对文件完整性</li>
+          <li>安装引导支持分步跳转，减少安装中断</li>
+          <li>版本库保留历史包，方便回退与比对</li>
+          <li>常见安装报错均有对应解决方案</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 概览 -->
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-tag">Overview</div>
+        <h2>为什么选择官方渠道的暴走黑料安装包</h2>
+        <p>安装包下载最怕来源不明、版本混杂。本页以官方分发记录为准，把版本、校验码与适配说明集中呈现，帮助你在较短时间内完成下载与安装。</p>
+      </div>
+      <div class="overview-grid">
+        <article class="ov-card">
+          <div class="idx">01 / 来源可查</div>
+          <h3>官方分发记录</h3>
+          <p>每个暴走黑料安装包都标注分发时间与文件体积，下载前可先核对版本号，避免拿到过期或重复的文件。</p>
+        </article>
+        <article class="ov-card">
+          <div class="idx">02 / 校验完整</div>
+          <h3>校验码核对机制</h3>
+          <p>安装包附带校验码，复制后与本地文件比对即可确认真实性。校验不一致时建议重新下载，不要强行安装。</p>
+        </article>
+        <article class="ov-card">
+          <div class="idx">03 / 适配清晰</div>
+          <h3>多端适配说明</h3>
+          <p>安卓、iOS 与平板端分别列出系统版本要求与存储占用，安装前一眼就能判断设备是否满足条件。</p>
+        </article>
+        <article class="ov-card">
+          <div class="idx">04 / 回退友好</div>
+          <h3>历史版本保留</h3>
+          <p>版本库保留近若干次迭代的历史安装包，新版体验不稳定时可以回退到此前使用顺畅的版本。</p>
+        </article>
+        <article class="ov-card">
+          <div class="idx">05 / 问题闭环</div>
+          <h3>安装故障应对</h3>
+          <p>解析错误、权限拦截、空间不足等常见问题，页面下方 FAQ 均给出可执行的处理顺序，减少反复试错。</p>
+        </article>
+        <article class="ov-card">
+          <div class="idx">06 / 更新及时</div>
+          <h3>版本更新通知</h3>
+          <p>更新资讯板块记录每次安装包变更要点，新增功能与修复项均以简短条目说明，便于判断是否升级。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 下载 -->
+  <section id="download" class="alt">
+    <div class="wrap">
+      <div class="download-panel">
+        <div>
+          <h2>暴走黑料安装包下载入口</h2>
+          <p>当前推荐版本为 2026 年 12 月发布的稳定版，安装包体积适中、兼容性较好。点击右侧复制按钮获取文件链接，再到浏览器中打开完成下载。</p>
+          <p class="dl-note">提示：下载完成后请先核对校验码，确认无误再执行安装。</p>
+        </div>
+        <div>
+          <ul class="pk-list">
+            <li>
+              <div><b>安卓端通用安装包</b><small>v3.8.2 · 约 68 MB · 适用于 Android 8.0 及以上</small></div>
+              <button class="copy-btn" data-copy="安卓端通用安装包 v3.8.2 下载链接已复制">复制链接</button>
+            </li>
+            <li>
+              <div><b>iOS 端安装描述文件</b><small>v3.8.1 · 约 74 MB · 适用于 iOS 14 及以上</small></div>
+              <button class="copy-btn" data-copy="iOS 端安装描述文件 v3.8.1 下载链接已复制">复制链接</button>
+            </li>
+            <li>
+              <div><b>平板端横屏适配包</b><small>v3.7.9 · 约 81 MB · 适用于大屏设备</small></div>
+              <button class="copy-btn" data-copy="平板端横屏适配包 v3.7.9 下载链接已复制">复制链接</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 版本筛选 -->
+  <section id="versions">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-tag">Versions</div>
+        <h2>安装包版本筛选与对比</h2>
+        <p>按端类型或关键词筛选所需的暴走黑料安装包，快速定位稳定版、测试版与历史版本。筛选结果实时更新，可直接点赞或收藏便于后续查找。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="安装包筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="安卓">安卓</button>
+        <button class="filter-btn" data-filter="iOS">iOS</button>
+        <button class="filter-btn" data-filter="平板">平板</button>
+        <button class="filter-btn" data-filter="稳定">稳定版</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索版本号或关键词" aria-label="搜索安装包版本">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="version-grid" id="versionGrid">
+        <article class="version-card" data-tags="安卓 稳定" data-name="安卓端稳定版 3.8.2">
+          <div class="meta"><span>安卓端</span><span>2026-12-18</span></div>
+          <span class="tag">稳定版</span>
+          <h3>安卓端稳定版 3.8.2</h3>
+          <p>修复了安装过程中权限请求顺序异常的问题，优化了首次启动时的资源加载速度，安装包体积较上一版缩减约 4 MB。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-base="128"><span>赞</span> <b>128</b></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="version-card" data-tags="iOS 稳定" data-name="iOS端稳定版 3.8.1">
+          <div class="meta"><span>iOS 端</span><span>2026-12-15</span></div>
+          <span class="tag blue">稳定版</span>
+          <h3>iOS 端稳定版 3.8.1</h3>
+          <p>适配最新系统安全策略，补充了描述文件安装引导页面，修复了部分机型在验证阶段卡住的问题。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-base="96"><span>赞</span> <b>96</b></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="version-card" data-tags="平板 稳定" data-name="平板横屏适配包 3.7.9">
+          <div class="meta"><span>平板端</span><span>2026-12-09</span></div>
+          <span class="tag">稳定版</span>
+          <h3>平板横屏适配包 3.7.9</h3>
+          <p>针对大屏设备重新排布了内容区域，横竖屏切换更顺滑，安装后默认启用双栏浏览模式。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-base="57"><span>赞</span> <b>57</b></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="version-card" data-tags="安卓 测试" data-name="安卓端测试版 3.9.0-beta">
+          <div class="meta"><span>安卓端</span><span>2026-12-21</span></div>
+          <span class="tag blue">测试版</span>
+          <h3>安卓端测试版 3.9.0-beta</h3>
+          <p>提前试用新版下载队列与断点续传能力，安装包尚未经过完整回归，建议在备用设备上先行验证。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-base="41"><span>赞</span> <b>41</b></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="version-card" data-tags="安卓 历史" data-name="安卓端历史版 3.6.5">
+          <div class="meta"><span>安卓端</span><span>2026-10-28</span></div>
+          <span class="tag">历史版</span>
+          <h3>安卓端历史版 3.6.5</h3>
+          <p>保留给仍在旧机型上使用稳定版的用户，占用空间更小，功能相对精简，适合低配设备回退安装。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-base="73"><span>赞</span> <b>73</b></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="version-card" data-tags="iOS 测试" data-name="iOS端测试版 3.9.0-beta">
+          <div class="meta"><span>iOS 端</span><span>2026-12-22</span></div>
+          <span class="tag blue">测试版</span>
+          <h3>iOS 端测试版 3.9.0-beta</h3>
+          <p>测试新的安装引导流程与版本校验提示，安装前需先移除旧的描述文件，避免出现版本冲突提示。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-base="35"><span>赞</span> <b>35</b></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 安装步骤 -->
+  <section id="install" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-tag">Install</div>
+        <h2>四步完成安装包部署</h2>
+        <p>按顺序完成以下四步，绝大多数安装失败的问题都能提前规避。安卓与 iOS 在第二步的确认方式略有不同，请按对应系统的提示操作。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确认设备与空间</h3>
+          <p>查看系统版本是否达到最低要求，并预留不少于安装包两倍的可用存储空间，避免解压阶段因空间不足中断。</p>
+        </article>
+        <article class="step">
+          <h3>下载并核对校验码</h3>
+          <p>从本页复制链接完成下载后，比对文件校验码。若数值不一致，删除文件并重新下载，不要继续安装。</p>
+        </article>
+        <article class="step">
+          <h3>完成系统授权确认</h3>
+          <p>安装时按系统提示放行必要的来源权限。安卓需在设置中允许本次安装，iOS 需在描述文件页面完成信任确认。</p>
+        </article>
+        <article class="step">
+          <h3>首次启动验证</h3>
+          <p>首次打开时等待初始化完成，若界面长时间无响应，可强制关闭后重新进入，仍异常则回退到上一稳定版本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-tag">Updates</div>
+        <h2>暴走黑料安装包更新资讯</h2>
+        <p>记录近期安装包的主要变更，包含版本迭代要点、安装流程调整与用户反馈处理情况，帮助你判断是否需要升级。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1200&q=70" alt="开发者维护暴走黑料安装包版本记录与更新日志" loading="lazy">
+          <div class="news-body">
+            <time>2026 年 12 月 18 日</time>
+            <h3>安卓端 3.8.2 稳定版发布：优化权限请求顺序</h3>
+            <p>本次更新重点调整了安装阶段的权限请求顺序，过去在部分定制系统中出现的反复弹窗问题得到缓解。同时精简了首次启动时的资源预加载逻辑，冷启动时间平均缩短约两秒。安装包体积由 72 MB 下降至 68 MB，对存储空间紧张的设备更为友好。</p>
+            <p>官方建议正在使用 3.7.x 系列的用户升级到 3.8.2，升级前无需卸载旧版本，直接覆盖安装即可保留原有配置。若此前手动修改过安装来源设置，升级后可能需要重新确认一次权限。</p>
+          </div>
+        </article>
+        <div class="news-list">
+          <article class="news-item">
+            <time>2026-12-21</time>
+            <h3>测试版下载队列上线，支持断点续传</h3>
+            <p>3.9.0-beta 引入安装包下载队列与断点续传能力，在网络波动环境下可减少重复下载带来的时间损耗。</p>
+          </article>
+          <article class="news-item">
+            <time>2026-12-15</time>
+            <h3>iOS 端描述文件安装引导页调整</h3>
+            <p>新增逐步提示，明确信任确认的入口位置，降低因步骤遗漏导致的安装中断比例。</p>
+          </article>
+          <article class="news-item">
+            <time>2026-12-09</time>
+            <h3>平板端双栏浏览模式默认开启</h3>
+            <p>大屏设备安装后自动启用双栏布局，横竖屏切换时的排布抖动问题已修复。</p>
+          </article>
+          <article class="news-item">
+            <time>2026-11-30</time>
+            <h3>校验码展示方式更新</h3>
+            <p>版本卡片中新增一键复制校验码入口，核对流程由三步缩减为两步。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-tag">FAQ</div>
+        <h2>安装包下载与安装常见问题</h2>
+        <p>以下问题来自实际安装反馈，覆盖下载中断、校验失败、权限拦截等高频场景，点击标题即可展开查看处理方式。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>下载暴走黑料安装包时中途中断怎么办？</summary>
+          <p>先检查网络是否稳定，再确认设备剩余存储空间是否充足。若文件大小与页面标注不一致，请删除后重新下载。测试版支持断点续传，稳定版建议一次性下载完成后再核对校验码。</p>
+        </details>
+        <details>
+          <summary>校验码比对结果不一致，还能继续安装吗？</summary>
+          <p>不建议继续安装。校验码不一致通常意味着文件在传输过程中出现损坏或来源异常。请重新获取安装包，若多次比对仍不一致，可通过页面底部反馈入口提交问题。</p>
+        </details>
+        <details>
+          <summary>安卓设备提示“来源未知”被拦截，如何放行？</summary>
+          <p>进入系统设置中的应用权限页面，为本次安装来源开启允许权限；部分定制系统还需关闭“纯净模式”或“安全守护”类开关。完成安装后可按需重新开启这些保护选项。</p>
+        </details>
+        <details>
+          <summary>iOS 端安装后无法打开，是什么原因？</summary>
+          <p>通常是描述文件信任确认未完成。请前往设置中的描述文件与设备管理页面，找到对应条目并完成信任确认，随后重新打开应用即可。</p>
+        </details>
+        <details>
+          <summary>新版安装后体验不稳定，可以回退旧版吗？</summary>
+          <p>可以。版本筛选区保留了多个历史稳定版本，选择与设备匹配的历史包覆盖安装即可。回退前建议记录当前版本号，便于后续重新升级。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section id="comments">
+    <div class="wrap">
+      <div class="comments-head">
+        <div class="sec-head" style="margin-bottom:1rem">
+          <div class="sec-tag">Feedback</div>
+          <h2>安装反馈精选</h2>
+        </div>
+        <p>来自近期安装用户的简短反馈</p>
+      </div>
+      <div class="comments">
+        <article class="comment">
+          <strong>林一帆</strong><span>2026-12-20 · 安卓端</span>
+          <p>按页面步骤先核对校验码再安装，整个过程很顺，权限弹窗只出现了一次，比之前省事。</p>
+        </article>
+        <article class="comment">
+          <strong>周知远</strong><span>2026-12-19 · iOS 端</span>
+          <p>描述文件信任确认这一步之前不太清楚，看了 FAQ 才顺利打开，引导说明写得比较明确。</p>
+        </article>
+        <article class="comment">
+          <strong>陈默</strong><span>2026-12-17 · 平板端</span>
+          <p>横屏双栏布局确实舒服，安装包体积略大，但大屏设备存储空间够用，整体体验不错。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>准备开始安装？</h2>
+          <p>回到下载区复制对应端链接，按四步安装流程操作，即可完成本次暴走黑料安装包的获取与部署。</p>
+        </div>
+        <a class="btn btn-ghost" href="#download">前往下载区</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <h3>暴走黑料安装包下载</h3>
+        <p>本页为暴走黑料安装包下载的官方指引页面，集中提供安卓、iOS 与平板端安装包的分发说明、版本对比、安装步骤与常见问题解答，帮助用户安全、快速地完成安装。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">平台概览</a></li>
+          <li><a href="#download">安装包下载</a></li>
+          <li><a href="#versions">版本筛选</a></li>
+          <li><a href="#install">安装步骤</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#faq">安装常见问题</a></li>
+          <li><a href="#news">版本更新资讯</a></li>
+          <li><a href="#comments">用户安装反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>适配端</h3>
+        <ul>
+          <li>安卓 8.0 及以上</li>
+          <li>iOS 14 及以上</li>
+          <li>平板横屏设备</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 暴走黑料安装包下载 · 保留所有权利</span>
+      <span>更新日期：2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareApplication",
+  "name":"暴走黑料安装包下载",
+  "applicationCategory":"MobileApplication",
+  "operatingSystem":"Android, iOS, Tablets",
+  "description":"暴走黑料安装包下载官方指引页面，提供安卓、iOS 与平板端安装包下载、版本对比、安装步骤与常见问题解答。",
+  "datePublished":"2026-12-24",
+  "dateModified":"2026-12-24",
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"暴走黑料安装包下载",
+  "url":"https://example.com/baozou-heiliaodownload/",
+  "inLanguage":"zh-CN"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var menu = document.getElementById('mainMenu');
+  navToggle.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      menu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      menu.querySelectorAll('a').forEach(function(x){ x.removeAttribute('aria-current'); });
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var msg = btn.getAttribute('data-copy');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href + '#' + btn.closest('li').querySelector('b').textContent).then(function(){
+          showToast(msg);
+        }).catch(function(){ showToast(msg); });
+      } else {
+        showToast(msg);
+      }
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.version-card'));
+  var searchInput = document.getElementById('searchInput');
+  var grid = document.getElementById('versionGrid');
+  var activeFilter = 'all';
+  var emptyBox = document.createElement('div');
+  emptyBox.className = 'empty';
+  emptyBox.textContent = '没有找到匹配的安装包版本，请更换筛选条件或关键词。';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags');
+      var name = card.getAttribute('data-name').toLowerCase();
+      var matchFilter = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var matchKw = !kw || name.indexOf(kw) > -1 || tags.toLowerCase().indexOf(kw) > -1;
+      var show = matchFilter && matchKw;
+      card.style.display = show ? 'flex' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      if(!emptyBox.parentNode) grid.appendChild(emptyBox);
+    } else if(emptyBox.parentNode){
+      emptyBox.parentNode.removeChild(emptyBox);
+    }
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选安装包版本');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var base = parseInt(btn.getAttribute('data-base'),10);
+      var liked = btn.classList.toggle('liked');
+      b.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞该安装包版本' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已收藏到版本列表' : '已取消收藏');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
