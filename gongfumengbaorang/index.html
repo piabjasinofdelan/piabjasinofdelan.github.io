@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>功夫萌宝_萌娃武术训练营_少儿功夫成长</title>
+<meta name="description" content="功夫萌宝是专注3至10岁儿童的武术成长品牌，提供校园武术课程、亲子训练营与线上跟练内容，让孩子在游戏中练出好体态与自信。">
+<meta name="keywords" content="功夫萌宝,萌娃武术训练营,少儿功夫成长">
+<meta property="og:title" content="功夫萌宝_萌娃武术训练营_少儿功夫成长">
+<meta property="og:description" content="功夫萌宝专注3至10岁儿童武术启蒙，课程轻松有趣，训练体态与专注力。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f5e;
+  --brand-2:#3f8f78;
+  --accent:#e8803a;
+  --accent-soft:#ffe4cf;
+  --ink:#1c2b27;
+  --ink-2:#44574f;
+  --line:#d6e2dc;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 12px 30px rgba(31,70,58,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{font-weight:800;font-size:1.35rem;letter-spacing:.06em;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.7em;height:.7em;border-radius:50%;background:var(--accent);display:inline-block}
+nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;font-size:.95rem}
+nav a{padding:.35rem .1rem;border-bottom:2px solid transparent;color:var(--ink-2);font-weight:600}
+nav a:hover,nav a:focus-visible{color:var(--brand);border-bottom-color:var(--accent)}
+.burger{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  width:46px;height:46px;cursor:pointer;padding:0;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);transition:.25s}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#1f5445 0%,#2f6f5e 55%,#3f8f78 100%);
+  padding:clamp(3rem,7vw,6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(600px 300px at 85% 15%,rgba(232,128,58,.35),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.9rem,1.2rem + 2.6vw,3.1rem);line-height:1.25;margin:.2rem 0 1rem;letter-spacing:.02em;
+}
+.hero h1 em{font-style:normal;color:#ffd9bd}
+.hero p.lead{font-size:clamp(1rem,.95rem + .3vw,1.15rem);color:#dcece5;max-width:36em;margin:0 0 1.6rem}
+.hero-img{border-radius:24px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28);border:5px solid rgba(255,255,255,.16)}
+.hero-img img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.25s;background:var(--accent);color:#fff;
+}
+.btn:hover,.btn:focus-visible{background:#d06f28;color:#fff;transform:translateY(-2px)}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.btn.ghost:hover,.btn.ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff}
+.stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.stats div strong{display:block;font-size:1.5rem;color:#ffd9bd;line-height:1.2}
+.stats div span{font-size:.85rem;color:#cfe3da}
+
+/* sections */
+section{padding:clamp(2.6rem,5vw,4.5rem) 0}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-kicker{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.18em;color:var(--brand-2);background:#e2f0ea;padding:.3rem .8rem;border-radius:999px}
+h2{font-size:clamp(1.4rem,1.05rem + 1.2vw,2rem);margin:.7rem 0 .6rem;line-height:1.35}
+h3{font-size:1.12rem;margin:0 0 .5rem}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* cards */
+.grid{display:grid;gap:1.25rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:0 2px 10px rgba(31,70,58,.05);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d3c9}
+.card p{color:var(--ink-2);margin:.4rem 0 0;font-size:.95rem}
+.card .badge{display:inline-block;font-size:.78rem;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:.15rem .6rem;border-radius:999px;margin-bottom:.6rem}
+
+/* course media */
+.course{overflow:hidden;padding:0}
+.course img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.course-body{padding:1.3rem 1.4rem 1.5rem}
+.course-meta{font-size:.85rem;color:var(--brand-2);font-weight:600;margin-top:.7rem;display:flex;gap:.9rem;flex-wrap:wrap}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);font-weight:600;
+  padding:.45rem 1.05rem;border-radius:999px;cursor:pointer;font-size:.9rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;margin-bottom:1rem;flex-wrap:wrap}
+.search-row input{
+  flex:1 1 16rem;padding:.7rem 1rem;border-radius:12px;border:1px solid var(--line);
+  background:var(--card);font-size:.95rem;color:var(--ink);
+}
+.search-row input:focus{outline:2px solid var(--brand-2);border-color:var(--brand-2)}
+.hint{font-size:.88rem;color:var(--ink-2);margin:0 0 1rem}
+.no-result{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:14px;color:var(--ink-2);background:var(--card)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem}
+.timeline li{
+  background:var(--card);border-left:5px solid var(--brand-2);border-radius:14px;padding:1.1rem 1.3rem;
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+}
+.timeline time{font-weight:800;color:var(--accent);font-size:.92rem;white-space:nowrap}
+
+/* faq */
+details.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1.2rem;margin-bottom:.75rem;
+  transition:border-color .2s;
+}
+details.faq[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+details.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--accent);font-weight:800;font-size:1.1rem;transition:.2s}
+details.faq[open] summary::after{content:"－"}
+details.faq p{color:var(--ink-2);margin:.6rem 0 0;font-size:.95rem}
+
+/* actions */
+.action-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+.mini{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.5rem 1rem;
+  font-weight:600;font-size:.9rem;color:var(--ink-2);cursor:pointer;display:inline-flex;gap:.4rem;align-items:center;transition:.2s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand);background:#eef7f2}
+.mini.active{background:var(--accent-soft);border-color:var(--accent);color:#b4530f}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,3vw,2.6rem);align-items:center}
+.about-grid img{border-radius:20px;box-shadow:var(--shadow)}
+.list-check{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.list-check li{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink-2);font-size:.96rem}
+.list-check li::before{content:"✔";color:var(--brand-2);font-weight:800;flex:none}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#123b31;color:#fff;padding:.8rem 1.4rem;border-radius:999px;font-size:.92rem;
+  box-shadow:0 14px 30px rgba(0,0,0,.28);z-index:100;transition:transform .3s ease;max-width:90vw;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* back to top */
+.totop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:48px;height:48px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:.3s;box-shadow:var(--shadow);z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--accent)}
+
+/* footer */
+footer{background:#1a2f28;color:#c9ddd5;padding:2.6rem 0 1.4rem;margin-top:1rem}
+footer h3{color:#fff;font-size:1rem}
+footer a{color:#c9ddd5}
+footer a:hover{color:#ffd9bd}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.foot-grid p,.foot-grid li{font-size:.9rem;color:#a9c3ba}
+.foot-grid ul{list-style:none;padding:0;margin:.6rem 0 0;display:grid;gap:.45rem}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.84rem;color:#8fada3;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-flex}
+  nav{width:100%}
+  nav ul{
+    display:none;flex-direction:column;gap:.2rem;padding:.6rem 0 1rem;
+  }
+  nav[data-open="true"] ul{display:flex}
+  nav a{display:block;padding:.6rem .3rem;border-bottom:1px solid var(--line)}
+  .g3,.g2,.about-grid,.foot-grid{grid-template-columns:1fr}
+  .timeline li{grid-template-columns:1fr;gap:.3rem}
+  .stats{gap:1.2rem}
+  .hero{padding:2.2rem 0 2.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>功夫萌宝</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">
+      <span></span>
+    </button>
+    <nav id="mainnav" data-open="false" aria-label="主导航">
+      <ul>
+        <li><a href="#courses">课程体系</a></li>
+        <li><a href="#calendar">训练日历</a></li>
+        <li><a href="#stories">成长故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#about">关于功夫萌宝</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="sec-kicker">3—10 岁儿童武术启蒙</span>
+        <h1 id="hero-title">功夫萌宝，让<em>萌娃武术训练营</em>成为童年最好的礼物</h1>
+        <p class="lead">功夫萌宝把传统拳法与游戏化教学融在一起，用一节课的时间，带孩子练出挺拔体态、清晰节奏和落落大方的自信。从礼、站、步，到拳、掌、腿，每一次打卡都是一段看得见的成长。</p>
+        <div class="cta-row">
+          <a class="btn" href="#courses">查看课程体系</a>
+          <a class="btn ghost" href="#about">了解品牌理念</a>
+        </div>
+        <div class="stats">
+          <div><strong>26</strong><span>合作园校与社区</span></div>
+          <div><strong>8</strong><span>年实战教学经验</span></div>
+          <div><strong>4.9</strong><span>家长口碑评分</span></div>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1555597673-b21d5c935865?auto=format&fit=crop&w=900&q=70" alt="功夫萌宝小学员在训练垫上练习马步与冲拳动作" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <section id="courses" aria-labelledby="courses-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">课程体系</span>
+        <h2 id="courses-title">按年龄分层的萌娃武术训练营</h2>
+        <p>每个年龄段的身体能力与注意力长度都不同。功夫萌宝用三套阶梯课程，让孩子从“玩得开心”稳步走向“练得扎实”。</p>
+      </div>
+
+      <div class="search-row">
+        <label for="search" class="visually-hidden" style="position:absolute;left:-9999px">搜索课程</label>
+        <input id="search" type="search" placeholder="输入课程名称，如：体态、亲子、五步拳" autocomplete="off">
+      </div>
+
+      <div class="filters" role="group" aria-label="课程标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="启蒙" aria-pressed="false">启蒙</button>
+        <button class="chip" data-filter="体态" aria-pressed="false">体态</button>
+        <button class="chip" data-filter="亲子" aria-pressed="false">亲子</button>
+        <button class="chip" data-filter="进阶" aria-pressed="false">进阶</button>
+      </div>
+
+      <p class="hint" id="resultHint">共 6 门课程，当前显示 6 门。</p>
+
+      <div class="grid g3" id="courseGrid">
+        <article class="card course" data-tags="启蒙 亲子">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=70" alt="功夫萌宝启蒙班小朋友跟随老师做热身游戏" loading="lazy" width="700" height="437">
+          <div class="course-body">
+            <span class="badge">3—5 岁</span>
+            <h3>萌趣启蒙班</h3>
+            <p>以动物模仿与节奏游戏为主，认识礼、站、蹲、跑跳，培养听口令和排队等待的习惯，让第一次接触武术的孩子不害怕、不厌倦。</p>
+            <div class="course-meta"><span>课时 45 分钟</span><span>小班 8 人</span></div>
+          </div>
+        </article>
+
+        <article class="card course" data-tags="体态 进阶">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=70" alt="功夫萌宝小学员在镜面前练习挺胸抬头的基本体态" loading="lazy" width="700" height="437">
+          <div class="course-body">
+            <span class="badge">5—7 岁</span>
+            <h3>体态矫正班</h3>
+            <p>针对含胸、驼背、内八等常见问题，用蹲马步、提膝、开胯与肩部拉伸组合训练，配合靠墙站姿检测，四到六周就能看到站姿变化。</p>
+            <div class="course-meta"><span>课时 60 分钟</span><span>含体态记录</span></div>
+          </div>
+        </article>
+
+        <article class="card course" data-tags="启蒙 进阶">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=700&q=70" alt="教练指导孩子练习五步拳的手型与步法" loading="lazy" width="700" height="437">
+          <div class="course-body">
+            <span class="badge">6—8 岁</span>
+            <h3>五步拳进阶班</h3>
+            <p>系统的拳、掌、勾与弓、马、仆、虚、歇五步训练，完整演练五步拳套路，锻炼动作记忆与身体协调，为套路表演打好底子。</p>
+            <div class="course-meta"><span>课时 75 分钟</span><span>套路考核</span></div>
+          </div>
+        </article>
+
+        <article class="card course" data-tags="亲子 启蒙">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=70" alt="功夫萌宝亲子班家长与孩子在垫上一起练拳互动" loading="lazy" width="700" height="437">
+          <div class="course-body">
+            <span class="badge">周末专场</span>
+            <h3>功夫亲子班</h3>
+            <p>家长与孩子同场对练，通过推手游戏、口令接力与击掌鼓励，把训练变成家庭共同的周末仪式，也帮家长掌握可在家复盘的练习方法。</p>
+            <div class="course-meta"><span>课时 90 分钟</span><span>一大一小</span></div>
+          </div>
+        </article>
+
+        <article class="card course" data-tags="体态 进阶">
+          <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=700&q=70" alt="功夫萌宝长拳班孩子在空地上练习踢腿与平衡" loading="lazy" width="700" height="437">
+          <div class="course-body">
+            <span class="badge">8—10 岁</span>
+            <h3>长拳与平衡班</h3>
+            <p>侧重腿法力量、单腿平衡与转体控制，配合呼吸节奏练习，帮助孩子提升爆发力与专注时长，适合有意参加校园展演的家庭。</p>
+            <div class="course-meta"><span>课时 90 分钟</span><span>展演排期</span></div>
+          </div>
+        </article>
+
+        <article class="card course" data-tags="进阶 亲子">
+          <img src="https://images.unsplash.com/photo-1564093497595-593b96d80180?auto=format&fit=crop&w=700&q=70" alt="功夫萌宝线上跟练课程的家庭客厅练习场景" loading="lazy" width="700" height="437">
+          <div class="course-body">
+            <span class="badge">线上跟练</span>
+            <h3>客厅十分钟</h3>
+            <p>每天十分钟的短视频跟练，客厅两步之内即可完成。动作分解清晰、配有口诀提示，适合课后复习与雨天在家保持训练节奏。</p>
+            <div class="course-meta"><span>短视频</span><span>可回看</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="no-result" id="noResult">没有找到匹配的课程，试试“体态”“亲子”或“萌趣启蒙班”等关键词。</div>
+    </div>
+  </section>
+
+  <section id="calendar" aria-labelledby="calendar-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">品牌动态</span>
+        <h2 id="calendar-title">功夫萌宝最近的训练日历与活动</h2>
+        <p>从季度考核到社区展演，我们把每一场活动都当作孩子一次登台的机会。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-27">12 月 27 日</time>
+          <div>
+            <h3>冬季体态检测开放日</h3>
+            <p>现场提供靠墙站姿检测与坐姿记录，家长可拿到一份孩子四季身高与体态的对照卡。当天报名体态矫正班可安排一次课后复盘。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2027-01-10">1 月 10 日</time>
+          <div>
+            <h3>萌娃五步拳分组考核</h3>
+            <p>进阶班学员按组完成套路演练，教练记录动作完整度、重心稳定与眼神节奏三项评分，考核视频同步发送给家长。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2027-01-24">1 月 24 日</time>
+          <div>
+            <h3>社区新春武术小展演</h3>
+            <p>功夫萌宝联合周边社区举办小型展演，孩子可自愿选择单人套路或亲子对练节目，全程约 90 分钟，设置观众席与家长互动区。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2027-02-07">2 月 7 日</time>
+          <div>
+            <h3>亲子推手游戏营</h3>
+            <p>以轻对抗、零受伤风险为前提设计推手与平衡游戏，帮助家长与孩子建立信任，也让孩子在输赢中学会控制力度与情绪。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">成长故事</span>
+        <h2 id="stories-title">来自训练垫边的家长记录</h2>
+        <p>这些是家长愿意分享的日常片段，也正是功夫萌宝坚持小班教学与长期陪伴的理由。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="badge">体态变化</span>
+          <h3>从含胸到挺直</h3>
+          <p>一位六岁孩子的妈妈提到，刚开始孩子讲话筒前总爱低头，经过两个多月体态矫正班训练，老师说她站在队列里明显更精神了。</p>
+          <div class="action-row">
+            <button class="mini like" data-count="38" aria-pressed="false">👍 有用 <span>38</span></button>
+            <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">亲子共练</span>
+          <h3>周末不再各自低头</h3>
+          <p>亲子班的爸爸说，原本周末各忙各的，现在全家人会一起练十分钟马步和击掌节奏，孩子还会主动纠正大人的手型。</p>
+          <div class="action-row">
+            <button class="mini like" data-count="24" aria-pressed="false">👍 有用 <span>24</span></button>
+            <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">专注力</span>
+          <h3>一套拳的完整记忆</h3>
+          <p>八岁学员在五步拳进阶班坚持三个学期，家长说最意外的收获不是动作多标准，而是孩子能把一套动作从头到尾记住并讲给别人。</p>
+          <div class="action-row">
+            <button class="mini like" data-count="31" aria-pressed="false">👍 有用 <span>31</span></button>
+            <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <div class="action-row">
+        <button class="mini" id="copyLink">🔗 复制本文链接</button>
+        <button class="mini" id="shareHint">📣 分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">常见问答</span>
+        <h2 id="faq-title">家长最常问的六个问题</h2>
+        <p>把心里话说出来，选择才不纠结。以下是功夫萌宝各校区反馈最多的疑问。</p>
+      </div>
+
+      <details class="faq" open>
+        <summary>孩子零基础、体能偏弱，可以报名吗？</summary>
+        <p>完全可以。萌娃武术训练营的启蒙班就是从零开始设计的，前两周以走、跑、跳、蹲等基础动作和游戏为主，教练会根据孩子当天的状态调整强度，不会做高难度的对抗。</p>
+      </details>
+      <details class="faq">
+        <summary>武术训练会不会影响孩子长个子？</summary>
+        <p>合理的武术训练强调开肩、开胯与脊柱延展，配合充分的拉伸和休息，反而有助于改善含胸驼背与坐姿问题。功夫萌宝每节课都设置热身与放松两段，训练量按年龄分层控制。</p>
+      </details>
+      <details class="faq">
+        <summary>一节课有多少人？家长可以旁听吗？</summary>
+        <p>常规班每班不超过八人，亲子班为一大一小同场。家长可以在观课区旁听，我们建议家长多记录、少指挥，把课堂节奏交给教练和孩子自己。</p>
+      </details>
+      <details class="faq">
+        <summary>需要准备什么装备？</summary>
+        <p>一双鞋底耐磨、侧向支撑好的运动鞋，一套方便活动的长袖长裤即可。首次体验课由功夫萌宝提供训练垫与基础护具，正式入班后再根据需要准备练功服。</p>
+      </details>
+      <details class="faq">
+        <summary>如果中途请假，课程怎么安排？</summary>
+        <p>每个学期开放两次免费补课名额，可加入同级别的其他时段。线上跟练内容会同步开放回看，方便孩子在缺席后把动作要点补上。</p>
+      </details>
+      <details class="faq">
+        <summary>怎么判断孩子适合长期练习？</summary>
+        <p>观察三件事：下课后愿不愿意复述动作口诀、一个月后站姿和眼神是否有变化、遇到困难动作是否愿意再试一次。这三个迹象比一次考核成绩更能说明适不适合。</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">关于品牌</span>
+        <h2 id="about-title">功夫萌宝的少儿功夫成长主张</h2>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>功夫萌宝创立于城市社区与幼儿园园所之间，初衷很简单：让武术不再是压力式培训班，而是一门孩子愿意每周见面的功课。我们坚持“先有礼，再有功”，从问好、排队、收垫子这些小事开始，教孩子尊重同伴，也尊重自己的身体。</p>
+          <p>课程团队由武术教练与儿童体能老师共同构成，教案每学期更新一次；每节课都有清晰的目标和可记录的结果，家长能看见的不只是汗水，还有孩子站得更直、说话更有底气。</p>
+          <ul class="list-check">
+            <li>小班授课，每班不超过八人，教练记得住每个孩子的节奏。</li>
+            <li>分层课程设计，从启蒙游戏到套路考核逐级进阶。</li>
+            <li>线下训练与线上跟练结合，缺课也能跟上进度。</li>
+            <li>每学期一次体态记录，用可对照的方式呈现成长。</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1594737625785-a6cbdabd333c?auto=format&fit=crop&w=800&q=70" alt="功夫萌宝教练团队在训练场地为孩子们整理护具与训练垫" loading="lazy" width="800" height="533">
+        </div>
+      </div>
+      <div class="action-row">
+        <button class="mini" id="coachInfo">👤 查看教练团队信息</button>
+        <button class="mini fav" aria-pressed="false">☆ 收藏本页</button>
+        <button class="mini like" data-count="57" aria-pressed="false">👍 本页有用 <span>57</span></button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>功夫萌宝</h3>
+        <p>专注 3—10 岁儿童武术启蒙与体态训练，以功夫萌宝的小班课程陪伴孩子度过有序、有礼、有力量的童年。萌娃武术训练营常年招募，欢迎社区、幼儿园合作。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#courses">课程体系</a></li>
+          <li><a href="#calendar">训练日历</a></li>
+          <li><a href="#stories">成长故事</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul>
+          <li>课程咨询：周一至周日 09:00—20:00</li>
+          <li>合作信箱：hello@kungfumengbao.cn</li>
+          <li>城市体验点：社区活动中心与园所体育馆</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 功夫萌宝 · 少儿功夫成长品牌</span>
+      <span>页面内容为品牌展示信息，课程安排以各校区公告为准。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="totop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"功夫萌宝",
+  "alternateName":"萌娃武术训练营",
+  "description":"功夫萌宝是专注3至10岁儿童的武术启蒙与体态训练品牌，提供小班课程、亲子训练营与线上跟练内容。",
+  "foundingDate":"2018",
+  "areaServed":"中国",
+  "email":"hello@kungfumengbao.cn",
+  "url":"https://www.kungfumengbao.cn/",
+  "knowsAbout":["少儿功夫成长","萌娃武术训练营","儿童体态矫正"],
+  "makesOffer":{
+    "@type":"Offer",
+    "name":"萌娃武术训练营课程",
+    "category":"儿童武术培训"
+  }
+}
+</script>
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.getAttribute('data-open') === 'true';
+    nav.setAttribute('data-open', String(!open));
+    burger.setAttribute('aria-expanded', String(!open));
+    burger.setAttribute('aria-label', open ? '展开导航菜单' : '收起导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.setAttribute('data-open','false');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('search');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var courses = Array.prototype.slice.call(document.querySelectorAll('#courseGrid .course'));
+  var hint = document.getElementById('resultHint');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    courses.forEach(function(card){
+      var title = card.querySelector('h3').textContent.toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tags = card.getAttribute('data-tags') || '';
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var matchQuery = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var visible = matchTag && matchQuery;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    hint.textContent = '共 ' + courses.length + ' 门课程，当前显示 ' + shown + ' 门。';
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      likeBtn.setAttribute('aria-pressed', String(!pressed));
+      likeBtn.classList.toggle('active', !pressed);
+      if(span) span.textContent = pressed ? base : base + 1;
+      showToast(pressed ? '已取消点赞' : '感谢你的认可，已点赞 +1');
+      return;
+    }
+    var favBtn = e.target.closest('.fav');
+    if(favBtn){
+      var on = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', String(!on));
+      favBtn.classList.toggle('active', !on);
+      favBtn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已加入你的收藏');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(ta);
+      showToast('链接已复制，可发送给朋友');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可发送给朋友'); }, fallback);
+    } else { fallback(); }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareHint').addEventListener('click', function(){
+    showToast('分享提示：长按页面或点击浏览器分享按钮，把功夫萌宝推荐给朋友');
+  });
+
+  /* 教练信息 */
+  document.getElementById('coachInfo').addEventListener('click', function(){
+    showToast('教练团队：4 位武术教练、3 位儿童体能老师，平均教龄 6 年');
+  });
+
+  /* 回到顶部 */
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    totop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  totop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
